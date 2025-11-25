@@ -1,0 +1,294 @@
+/* Custom Properties: Feminine, Rose/Pink Gold Theme */
+:root {
+    --color-bg-light: #fafafa;      /* Off-White/Light Beige for comfort */
+    --color-bg-medium: #f8f0f0;     /* Soft Pinkish-White for sections */
+    --color-bg-alt: #f1eaea;        /* Alternative background (Pale Rose) */
+    --color-text-dark: #333333;     /* Deep Grey/Black text */
+    --color-text-dim: #5c5c5c;      /* Dimmer text for body content */
+    --color-text-accent: #e76c8e;   /* Accent color (Deep Rose Pink) */
+    --color-primary-btn: #e76c8e;   /* Primary button background */
+    --color-border: #f3d9d9;        /* Soft border color */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg-light);
+    color: var(--color-text-dim);
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--color-text-dark); 
+    margin-bottom: 15px;
+}
+h3 {
+    font-size: 2.2em;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-border);
+    margin-bottom: 40px;
+    text-align: center;
+}
+h4 {
+    color: var(--color-text-accent);
+    font-weight: 700;
+}
+
+a {
+    color: var(--color-text-accent);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+a:hover {
+    color: #f7a4b8; /* Lighter pink on hover */
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: #ffffff; /* Pure white header for freshness */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: var(--color-text-accent); 
+    letter-spacing: 1px;
+    font-family: var(--font-heading);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: var(--color-text-dark);
+    font-weight: 500;
+    padding: 5px 0;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+nav ul li a:hover {
+    color: var(--color-text-accent);
+    border-bottom: 2px solid var(--color-text-accent);
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.3s;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.primary-btn {
+    background-color: var(--color-primary-btn);
+    color: #ffffff; /* White text on pink button */
+}
+
+.primary-btn:hover {
+    background-color: #f7a4b8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(231, 108, 142, 0.5);
+}
+
+/* --- Section Styling --- */
+section {
+    padding: 80px 0;
+}
+
+.dark-bg-alt {
+    background-color: var(--color-bg-alt);
+}
+
+/* Content Blocks for text-focused sections */
+.content-section {
+    text-align: left;
+}
+
+.text-block {
+    margin-bottom: 40px;
+    padding: 25px;
+    border-left: 5px solid var(--color-text-accent);
+    background-color: var(--color-bg-medium);
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: linear-gradient(180deg, var(--color-bg-light) 0%, var(--color-bg-alt) 100%);
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero-content h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-family: var(--font-heading);
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    color: var(--color-text-dark);
+}
+
+/* --- Ingredient/Tech Grid --- */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.tech-card {
+    background-color: #ffffff; /* Pure white card for contrast */
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    transition: box-shadow 0.3s;
+}
+.tech-card:hover {
+    box-shadow: 0 6px 15px rgba(231, 108, 142, 0.2);
+}
+
+/* --- Contact/Newsletter Section --- */
+.contact-section {
+    background-color: var(--color-bg-medium);
+    padding: 60px 0;
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0 20px;
+}
+
+.newsletter-form input {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: var(--color-text-dark);
+    font-size: 1em;
+}
+
+.newsletter-form input:focus {
+    border-color: var(--color-text-accent);
+    outline: none;
+    box-shadow: 0 0 5px rgba(231, 108, 142, 0.3);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #ffffff;
+    border-top: 2px solid var(--color-border);
+    padding: 30px 0;
+    font-size: 0.9em;
+    text-align: center;
+    color: var(--color-text-dim);
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: var(--color-text-dim);
+    margin: 0 15px;
+    transition: color 0.3s;
+    text-transform: uppercase;
+    font-size: 0.85em;
+}
+
+.footer-links a:hover {
+    color: var(--color-text-accent);
+}
+
+.copyright {
+    margin-top: 15px;
+    color: #999;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+    .container {
+        width: 95%;
+    }
+    header .container {
+        flex-direction: column;
+    }
+    
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 5px 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.5em;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter-form input {
+        width: 90%;
+    }
+}
